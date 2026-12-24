@@ -24,8 +24,8 @@ user's canvas as it lands.
 - **Not signed in:** the user approves access in their browser once. In
   Claude Code that is `/mcp`, then phived, then Authenticate; in Cursor, the
   Connect button on the phived tool card; in Codex, `codex mcp login phived`.
-- **`not_entitled`:** agents need phived PRO. Give the user the checkout link
-  from the error instead of retrying.
+- **`not_entitled`:** the account has no agent access. Tell the user what the
+  error says instead of retrying.
 - **`rate_limited`:** wait a minute before the next change.
 
 ## Without MCP: the phived CLI
@@ -42,4 +42,4 @@ npx -y phived@1 tools --json              # every command with its JSON Schema
 ```
 
 Exit codes: `0` done, `1` refused (stderr says why), `2` usage, `3` signed
-out (run `npx -y phived@1 login`), `4` needs phived PRO, `5` rate limited.
+out (run `npx -y phived@1 login`), `4` no agent access, `5` rate limited.

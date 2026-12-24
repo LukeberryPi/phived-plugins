@@ -7,8 +7,8 @@ your canvas as it lands.
 
 Each plugin adds phived's hosted MCP server (`https://phived.com/mcp`) and a
 short skill that tells the agent when and how to use it. The first time the
-agent calls phived, you approve access in your browser. Agents need
-[phived PRO](https://phived.com/app?checkout=monthly).
+agent calls phived, you approve access in your browser. It is free
+with a phived account.
 
 [phived.com/connect](https://phived.com/connect) has a one-click install or a
 command for each app, and [phived.com/llms.txt](https://phived.com/llms.txt)
